@@ -1,7 +1,7 @@
 # IO-Link C4/PG52 - JSON Integration
 
 ## Workflow
-![image](https://user-images.githubusercontent.com/95340986/233950500-b134a1e6-594d-4891-8e27-0b566afcb052.png)
+![image](https://user-images.githubusercontent.com/95340986/233972737-f5c225e5-6a1a-41e3-86d8-2e4b1c6b5fac.png)
 
 ## More information
 * in general git branching model is applied (see https://nvie.com/posts/a-successful-git-branching-model/)
