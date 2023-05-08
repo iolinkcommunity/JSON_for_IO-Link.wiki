@@ -1,5 +1,11 @@
 # IO-Link C4/PG52 - JSON Integration
 
+## Next Release 06/11/2023
+* general fixes and improvements
+* MQTT extensions
+* Async API specification for MQTT
+* Wireless additions
+
 ## Workflow
 ![image](https://user-images.githubusercontent.com/95340986/233972737-f5c225e5-6a1a-41e3-86d8-2e4b1c6b5fac.png)
 
@@ -29,5 +35,4 @@
 
 * https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request
 ![image](https://user-images.githubusercontent.com/95340986/233951401-83c8c4a7-3662-4813-b567-4f02892b5b78.png)
-
 
