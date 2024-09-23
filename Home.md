@@ -1,6 +1,6 @@
 # IO-Link C4/PG52 - JSON Integration
 
-## Next Release ~~06/11/2023~~ Q1/2024
+## Next Release ~~ Q1/2024~~ Q1/2025
 * general fixes and improvements
 * MQTT extensions
 * Async API specification for MQTT
